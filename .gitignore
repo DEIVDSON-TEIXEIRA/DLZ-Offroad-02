@@ -1,0 +1,10 @@
+# Chave privada de assinatura: nunca vai para o Git
+*.biprivatekey
+# Pacote compactado (gerado a partir de @DLZ-MOD-PACK)
+*.zip
+# Lixo de ferramentas
+*.log
+*.bak
+Thumbs.db
+desktop.ini
+P3D.log

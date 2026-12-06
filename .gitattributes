@@ -1,0 +1,10 @@
+# Arquivos binários do DayZ: sem conversão de fim de linha
+*.pbo binary
+*.bisign binary
+*.bikey binary
+*.ogg binary
+*.edds binary
+*.paa binary
+*.tga binary
+*.p3d binary
+*.zip binary
